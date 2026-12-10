@@ -39,7 +39,7 @@
 ---
 
 ## Connect with Me
-[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=laptop&logoColor=white)](https://lukecolvin.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=laptop&logoColor=white)](https://alex-colvin.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucolvin/)
 
 ---
@@ -58,5 +58,3 @@
     <img src="/snake.svg" alt="Snake animation" />
   </picture>
 </div>
-
-POCTF:JKKFQ2XR
